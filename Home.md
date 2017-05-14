@@ -7,7 +7,6 @@ I worked for 3 years as a Software Developer at redBus (iBibo Ltd). I was fortun
 **Purpose:** This repository is created for the Web Development course work (CS5610).
 
 **Links:**
-
 Hosted environment on Heroku - <https://mathew-soumya-webdev.herokuapp.com/>
 
 Project Link -
