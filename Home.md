@@ -10,6 +10,6 @@ I worked for 3 years as a Software Developer at redBus (iBibo Ltd). I was fortun
 
 Hosted environment on Heroku - <https://mathew-soumya-webdev.herokuapp.com/>
 
-Project Link -
+Project Link - <https://mathew-soumya-webdev.herokuapp.com/project/index.html>
 
-Assignment Link -
+Assignment Link - 
