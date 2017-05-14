@@ -12,4 +12,4 @@ Hosted environment on Heroku - <https://mathew-soumya-webdev.herokuapp.com/>
 
 Project Link - <https://mathew-soumya-webdev.herokuapp.com/project/index.html>
 
-Assignment Link - 
+Assignment Link - <https://mathew-soumya-webdev.herokuapp.com/assignment/index.html>
