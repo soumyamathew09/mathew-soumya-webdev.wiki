@@ -6,7 +6,6 @@ Human Users - Fans, Artists and event managers.
 Goals- 
 
 
-
 a) Fans -    
 1. Find out the latest about their favourite artists and upcoming concerts.   
 2. Search for events happening around them.  
@@ -22,7 +21,8 @@ c) Event Managers  -
 2. Scan for new artists' to showcase at their events.  
 3. Reach out to the fans of the artists.  
 
-User Relations
+User Relations  
+
 a) Fans   -
  1. Follow artists  
  2. Message other fans  
