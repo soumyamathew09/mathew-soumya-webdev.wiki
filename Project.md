@@ -14,43 +14,43 @@ a) Fans -
 
 b) Artists -   
 1. Promote their latest music and music videos.  
-             2. View information about other musicians they'd like to collaborate with.  
-             3. Update special information about concerts (eg backstage photos).  
+2. View information about other musicians they'd like to collaborate with.  
+3. Update special information about concerts (eg backstage photos).  
 
-c) Event Managers   -
- 1. Promote their events through posts.  
-                    2. Scan for new artists' to showcase at their events.  
-                    3. Reach out to the fans of the artists.  
+c) Event Managers  -
+1. Promote their events through posts.  
+2. Scan for new artists' to showcase at their events.  
+3. Reach out to the fans of the artists.  
 
 User Relations
 a) Fans   -
  1. Follow artists  
-          2. Message other fans  
+ 2. Message other fans  
 
 b) Artists -  
  1. Follow other artists  
-             2. Message other artists and managers.  
+ 2. Message other artists and managers.  
 
 c) Event Managers -  
  1. Follow artists.    
-                    2. Message artists and fans.  
+ 2. Message artists and fans.  
 
 Domain Object Relations  
 a) Fans   -  
  1. Like artist's posts.  
-          2. Comment on posts.  
-          3. Attend event.  
+ 2. Comment on posts.  
+ 3. Attend event.  
 
 b) Artists-  
  1. Create posts on his page.  
-             2. Be linked to an event.  
+ 2. Be linked to an event.  
 
 c) Event Manager -  
  1. Create event.  
-                   2. Create posts.  
+ 2. Create posts.  
 
 
-Domain Object with Domain Object Relations  
+Domain Object with Domain Object Relations:    
 a) A post can have many comments or likes and can belong to an event or user's page.  
 b) An event can have many posts.  
 c) A list 'Attending' can contain many events.  
