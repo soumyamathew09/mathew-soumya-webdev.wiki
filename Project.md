@@ -4,9 +4,10 @@ Domain Objects - Songs, Artists' posts and fans' comments or reviews.
 Human Users - Fans, Artists and event managers.
 
 Goals- 
+
+
+
 a) Fans -  1. Find out the latest about their favourite artists and upcoming concerts. 
-
-
            2. Search for events happening around them.
            3. Share comments and reviews on artist's music.
 
