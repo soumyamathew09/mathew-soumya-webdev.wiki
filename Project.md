@@ -1,6 +1,7 @@
 This project will serve as a platform for fans to search, follow and be updated on the events that their favourite artists have lined up. Along with following the artist and their releases, the fans can also receive personalised messages and special backstage footage that the artists can share on their pages. By fetching the event information through third party APIs this web application can be used to always be informed about when your favourite artists and bands are in your city. This also gives you the opportunity to discover new upcoming artists. 
 
-Domain Objects - Songs, Artists' posts and fans' comments or reviews.
+Domain Objects - Songs, Artists' posts and fans' comments or reviews.  
+
 Human Users - Fans, Artists and event managers.
 
 Goals- 
